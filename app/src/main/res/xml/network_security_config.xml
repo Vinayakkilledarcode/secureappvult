@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Block cleartext for vault/crypto operations by default -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </base-config>
+    <!-- Allow HTTP for the built-in browser (user is browsing sites directly) -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">an1.com</domain>
+        <domain includeSubdomains="true">apkpure.com</domain>
+        <domain includeSubdomains="true">apkmirror.com</domain>
+        <domain includeSubdomains="true">happymod.com</domain>
+        <domain includeSubdomains="true">revdl.com</domain>
+        <domain includeSubdomains="true">apkdone.com</domain>
+        <domain includeSubdomains="true">apkcombo.com</domain>
+        <domain includeSubdomains="true">mob.org</domain>
+        <domain includeSubdomains="true">modapkdown.com</domain>
+    </domain-config>
+</network-security-config>

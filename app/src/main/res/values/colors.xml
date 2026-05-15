@@ -1,0 +1,34 @@
+<resources>
+    <!-- Tachiyomi-inspired dark palette -->
+    <color name="bg_dark">#0E0E13</color>
+    <color name="bg_surface">#16161D</color>
+    <color name="bg_card">#1C1C25</color>
+    <color name="bg_card2">#232330</color>
+    <color name="bg_elevated">#2A2A38</color>
+
+    <!-- Accent colors -->
+    <color name="accent_cyan">#00C2FF</color>
+    <color name="accent_cyan_dim">#1A3A4A</color>
+    <color name="accent_purple">#9B59FF</color>
+    <color name="accent_purple_dim">#2A1A4A</color>
+    <color name="accent_green">#00D68F</color>
+    <color name="accent_green_dim">#0D2E22</color>
+    <color name="accent_red">#FF4757</color>
+    <color name="accent_orange">#FF6B35</color>
+
+    <!-- Text -->
+    <color name="text_primary">#EEEEF5</color>
+    <color name="text_secondary">#8888AA</color>
+    <color name="text_muted">#44445A</color>
+    <color name="text_on_accent">#0E0E13</color>
+
+    <!-- System -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="overlay">#CC000000</color>
+    <color name="divider">#1F1F2E</color>
+
+    <!-- Nav bar -->
+    <color name="nav_selected">#00C2FF</color>
+    <color name="nav_unselected">#55556A</color>
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SecureVault</string>
+    <string name="library">Library</string>
+    <string name="browser">Browser</string>
+    <string name="settings">Settings</string>
+    <string name="import_apk">Import APK</string>
+    <string name="vault_empty">Your vault is empty</string>
+    <string name="vault_empty_sub">Download APKs via Chrome or use the built-in browser</string>
+</resources>
